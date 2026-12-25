@@ -14,7 +14,7 @@ A maintained fork of [flutter_linkify](https://pub.dev/packages/flutter_linkify)
 
 ```yaml
 dependencies:
-  flutter_linkify_ce: ^6.1.0
+  flutter_linkify_ce: ^6.1.1
 ```
 
 ```dart
@@ -103,3 +103,20 @@ Linkify(
 ```
 
 Found a bug? [Open an issue](https://github.com/Munawer-Ali/flutter_linkify_ce/issues).
+
+## FAQ
+
+**Is flutter_linkify still maintained?**
+The original `flutter_linkify` package has not had a release in a long time and many issues and pull requests are still open. `flutter_linkify_ce` is a maintained fork that keeps the same API and gets regular updates.
+
+**How do I migrate from flutter_linkify to flutter_linkify_ce?**
+Change the dependency in `pubspec.yaml` to `flutter_linkify_ce` and replace `package:flutter_linkify/` with `package:flutter_linkify_ce/` in your imports. That's it.
+
+**How do I style emails and URLs differently in flutter_linkify?**
+Use `linkStyleBuilder` in `flutter_linkify_ce`, it receives the `LinkableElement` so you can check `link is EmailElement`.
+
+**flutter_linkify ignores the system font size?**
+`flutter_linkify_ce` uses the system `TextScaler` by default and accepts a `textScaler` parameter.
+
+**Where do I report bugs?**
+On the [flutter_linkify_ce issue tracker](https://github.com/Munawer-Ali/flutter_linkify_ce/issues).

@@ -1,3 +1,8 @@
+## [6.1.1] - 2026-12-26
+
+- README: migration guide and FAQ.
+- Example app builds with current Flutter.
+
 ## [6.1.0] - 2026-12-26
 
 First release as `flutter_linkify_ce`, a maintained fork of `flutter_linkify` 6.0.0.
