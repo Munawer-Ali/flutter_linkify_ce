@@ -5,9 +5,11 @@ import 'dart:async';
 
 import 'package:url_launcher/url_launcher.dart';
 
-void main() => runApp(LinkifyExample());
+void main() => runApp(const LinkifyExample());
 
 class LinkifyExample extends StatelessWidget {
+  const LinkifyExample({super.key});
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(

@@ -1,5 +1,6 @@
 name: flutter_linkify_example
-description: flutter_linkify example
+description: flutter_linkify_ce example
+publish_to: none
 
 version: 1.0.0+1
 
