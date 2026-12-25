@@ -1,3 +1,15 @@
+## [6.1.0] - 2026-12-26
+
+First release as `flutter_linkify_ce`, a maintained fork of `flutter_linkify` 6.0.0.
+
+- New `linkStyleBuilder` to style each link on its own, e.g. emails vs urls (#134 by @mtrfnvwork). `linkStyle` still works.
+- New `textScaler`. Text now follows the system font size by default (#136 by @gabrc52). `textScaleFactor` is deprecated.
+- Copy/paste menu shows again in `SelectableLinkify` (#131 by @hukusuke1007).
+- `Linkify` and `SelectableLinkify` dispose their tap recognizers instead of leaking one per link on every build.
+- `Linkify` gets `selectionColor` for use inside `SelectionArea`.
+- `UserTagLinkifier`, `UserTagElement` and `defaultLinkifiers` are exported.
+- Requires Dart 3.4 / Flutter 3.22.
+
 ## [6.0.0] - 2023-05-15
 
 - Update to `linkify` v5

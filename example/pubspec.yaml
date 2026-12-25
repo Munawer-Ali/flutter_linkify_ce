@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   url_launcher: ^6.1.0
-  flutter_linkify:
+  flutter_linkify_ce:
     path: ..
   linkify: ^5.0.0
 

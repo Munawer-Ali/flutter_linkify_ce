@@ -1,7 +1,13 @@
-name: flutter_linkify
-description: Turns text URLs and emails into clickable inline links in text for Flutter.
-version: 6.0.0
-homepage: https://github.com/Cretezy/flutter_linkify
+name: flutter_linkify_ce
+description: Maintained fork of flutter_linkify. Turns URLs and emails in text into clickable links, with per-link styles and proper text scaling.
+version: 6.1.0
+repository: https://github.com/Munawer-Ali/flutter_linkify_ce
+issue_tracker: https://github.com/Munawer-Ali/flutter_linkify_ce/issues
+topics:
+  - linkify
+  - link
+  - text
+  - url
 
 environment:
   sdk: ^3.4.0

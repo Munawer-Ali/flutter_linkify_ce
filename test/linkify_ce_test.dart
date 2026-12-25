@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:flutter_linkify/flutter_linkify.dart';
+import 'package:flutter_linkify_ce/flutter_linkify.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 TextSpan _rootSpan(WidgetTester tester) {

@@ -1,28 +1,34 @@
-# `flutter_linkify` [![pub package](https://img.shields.io/pub/v/flutter_linkify.svg)](https://pub.dartlang.org/packages/flutter_linkify)
+# flutter_linkify_ce [![pub package](https://img.shields.io/pub/v/flutter_linkify_ce.svg)](https://pub.dev/packages/flutter_linkify_ce)
 
-Turns text URLs and emails into clickable inline links in text for Flutter.
+A maintained fork of [flutter_linkify](https://pub.dev/packages/flutter_linkify) by Charles-William Crete, which has not had a release since May 2023. Turns text URLs and emails into clickable inline links.
 
-Required Dart >=2.17 (has null-safety support).
+## What's new in this fork
 
-[Pub](https://pub.dartlang.org/packages/flutter_linkify) - [API Docs](https://pub.dartlang.org/documentation/flutter_linkify/latest/) - [GitHub](https://github.com/Cretezy/flutter_linkify)
+- `linkStyleBuilder` - style emails, urls or your own elements differently
+- `textScaler` - respects the system font size (accessibility)
+- Copy menu works again in `SelectableLinkify`
+- No more leaked tap recognizers
+- `UserTagLinkifier` is exported
 
-## Install
-
-Install by adding this package to your `pubspec.yaml`:
+## Switching from flutter_linkify
 
 ```yaml
 dependencies:
-  flutter_linkify: ^6.0.0
+  flutter_linkify_ce: ^6.1.0
 ```
 
-It is highly recommend that you also add a dependency on [`url_launcher`](https://pub.dartlang.org/packages/url_launcher) to open links in the browser/OS.
+```dart
+import 'package:flutter_linkify_ce/flutter_linkify.dart';
+```
+
+Nothing else changes. It's also a good idea to add [`url_launcher`](https://pub.dev/packages/url_launcher) to open links.
 
 ## Usage
 
 Basic:
 
 ```dart
-import 'package:flutter_linkify/flutter_linkify.dart';
+import 'package:flutter_linkify_ce/flutter_linkify.dart';
 
 Linkify(
   onOpen: (link) => print("Clicked ${link.url}!"),
@@ -35,7 +41,7 @@ Linkify(
 Add a style to non-links (yellow) or links (red), and open in browser using [`url_launcher`](https://pub.dartlang.org/packages/url_launcher):
 
 ```dart
-import 'package:flutter_linkify/flutter_linkify.dart';
+import 'package:flutter_linkify_ce/flutter_linkify.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 Linkify(
@@ -83,3 +89,17 @@ You can enable parsing of only some link types using the `linkifiers` option. UR
 Full example can be found at [`example/lib/main.dart`](example/lib/main.dart).
 
 ![Example Screenshot](https://github.com/Cretezy/flutter_linkify/raw/master/example/screenshot.png)
+
+### Style links by type
+
+```dart
+Linkify(
+  text: "Mail me@example.com or visit https://example.com",
+  linkStyleBuilder: (link) => link is EmailElement
+      ? const TextStyle(color: Colors.green)
+      : const TextStyle(color: Colors.blue),
+  onOpen: (link) => launchUrl(Uri.parse(link.url)),
+);
+```
+
+Found a bug? [Open an issue](https://github.com/Munawer-Ali/flutter_linkify_ce/issues).
