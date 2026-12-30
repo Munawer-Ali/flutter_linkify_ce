@@ -1,6 +1,6 @@
 name: flutter_linkify_ce
 description: Maintained fork of flutter_linkify. Turns URLs and emails in text into clickable links, with per-link styles and proper text scaling.
-version: 6.1.1
+version: 6.1.2
 repository: https://github.com/Munawer-Ali/flutter_linkify_ce
 issue_tracker: https://github.com/Munawer-Ali/flutter_linkify_ce/issues
 topics:
