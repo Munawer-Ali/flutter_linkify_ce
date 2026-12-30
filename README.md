@@ -2,6 +2,8 @@
 
 A maintained fork of [flutter_linkify](https://pub.dev/packages/flutter_linkify) by Charles-William Crete, which has not had a release since May 2023. Turns text URLs and emails into clickable inline links.
 
+<img src="https://raw.githubusercontent.com/Munawer-Ali/flutter_linkify_ce/main/screenshots/flutter_linkify.png" width="360" alt="Linkify turning URLs, emails and @mentions into links" />
+
 ## What's new in this fork
 
 - `linkStyleBuilder` - style emails, urls or your own elements differently
@@ -14,7 +16,7 @@ A maintained fork of [flutter_linkify](https://pub.dev/packages/flutter_linkify)
 
 ```yaml
 dependencies:
-  flutter_linkify_ce: ^6.1.1
+  flutter_linkify_ce: ^6.1.3
 ```
 
 ```dart
